@@ -1,18 +1,26 @@
-# Luna Telegram
+# Luna
 
-Bot dan Mini App Telegram untuk melacak siklus menstruasi dan kesuburan, dibangun di atas
-[Telegram Serverless](https://core.telegram.org/bots/serverless) (`tgcloud`). Terpisah dari
-`luna-kalender-siklus` (repo `html5-project`, versi HTML5 satu file tanpa server), bukan migrasi
-atau penggantinya.
+Luna adalah pelacak siklus menstruasi dan kesuburan di Telegram, berupa bot dan Mini App.
 
-## Status
+## Fitur
 
-Berjalan di tgcloud dan dideploy otomatis dari `main` lewat GitHub Actions. Tes: `npm test`.
-Versi terbaru ada di `docs/CHANGELOG.md`.
+- Kalender siklus berwarna: haid, masa subur, ovulasi, dan fase luteal, lengkap dengan keterangan tiap fase
+- Prediksi haid dan ovulasi yang makin akurat dengan catatan tes LH dan suhu basal
+- Pencatatan gejala harian, suhu basal, wellbeing, kontrasepsi, dan test pack
+- Analisis keteraturan siklus, pola PMS, dan hubungan gejala dengan fase
+- Mode program hamil
+- Pengingat harian
+- Laporan ringkas untuk dokter
+- Berbagi ringkasan fase dan prediksi, tanpa data pribadi
 
-## Dokumentasi
+## Memulai
 
-- `PRD.md` — spesifikasi logika produk.
-- `docs/` — arsitektur, changelog, patch notes, handoff, rencana.
-- `CLAUDE.md` — konteks kerja untuk sesi AI, termasuk alasan proyek ini tidak mengikuti
-  konvensi "single-file, tanpa build step" milik `html5-project`.
+Buka bot di Telegram dan kirim `/start`. Kirim `/app` untuk membuka Mini App, atau `/bantuan` untuk daftar perintah.
+
+## Privasi
+
+Data tersimpan di server dan terikat ke akun Telegram pemakainya. Semuanya bisa dihapus kapan saja dengan `/reset`. Luna bukan alat diagnosis medis.
+
+## Pengembangan
+
+Jalankan tes dengan `npm test`.
